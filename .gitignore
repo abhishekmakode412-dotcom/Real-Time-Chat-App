@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+client/.env
+server/.env
+
+# Builds & logs
+client/dist/
+server/uploads/*
+!server/uploads/.gitkeep
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
